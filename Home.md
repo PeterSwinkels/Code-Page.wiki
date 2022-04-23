@@ -1,0 +1,1 @@
+Does not work in plain DOSBox. Use DOSBox-X or another MS-DOS emulator that supports int 0x21,ah=0x66.
